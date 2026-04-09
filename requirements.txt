@@ -1,0 +1,5 @@
+streamlit
+pandas
+pyvis
+databricks-sql-connector
+plotly

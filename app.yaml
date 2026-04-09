@@ -1,0 +1,6 @@
+command: ["streamlit", "run", "app.py", "--server.port", "8000", "--server.address", "0.0.0.0"]
+env:
+  - name: STREAMLIT_GATHER_USAGE_STATS
+    value: "false"
+  - name: DATABRICKS_WAREHOUSE_ID
+    value: "1fc906287c416749"
